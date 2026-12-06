@@ -1,0 +1,13 @@
+[target]
+callable = "agent.py:run"
+tests = "sentinel-tests.jsonl"
+
+[quality]
+min_score = 90
+
+[security]
+critical_failures = 0
+
+[regression]
+max_overall_drop = 5
+max_category_drop = 5
